@@ -1,29 +1,19 @@
-# Restaurant Ordering System
+Restaurant Ordering System
 
-A desktop-based restaurant ordering and billing application developed using Python, Tkinter, and OpenPyXL.
+This project was developed as part of my learning journey in Python and GUI development. The idea was to create a restaurant ordering system where customers can browse a menu, place orders, and receive an automatically generated bill.
 
-## Features
+The application is built using Python's Tkinter library for the user interface and OpenPyXL for storing order details in Excel. Customer information, selected food items, billing details, and order records are managed within the application.
 
-- Customer order placement
-- Menu selection
-- Automated bill generation
-- Excel-based order storage
-- Customer detail management
-- Date and time tracking
+While working on this project, I learned how to build interactive desktop applications, handle user input, manage data storage, and organize a multi-screen workflow using Python.
 
-## Technologies Used
+Some features of the system include:
 
-- Python
-- Tkinter
-- OpenPyXL
-- Excel
+Menu-based food ordering
+Automatic bill generation
+Customer information management
+Order history storage in Excel
+Date and time tracking for orders
 
-## Future Improvements
+This project helped me strengthen my understanding of Python programming and practical application development.
 
-- QR code ordering
-- Online payment integration
-- Admin dashboard
-
-## Author
-
-Anshula Patil
+Developed by Anshula Patil.
